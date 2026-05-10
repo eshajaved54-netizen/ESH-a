@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Esha Javed | Personal Portfolio</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+            scroll-behavior:smooth;
+        }
+
+        body{
+            background:linear-gradient(to right,#0f2027,#203a43,#2c5364);
+            color:white;
+        }
+
+        /* NAVBAR */
+
+        nav{
+            width:100%;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:20px 60px;
+            background:rgba(0,0,0,0.3);
+            position:sticky;
+            top:0;
+            z-index:1000;
+            backdrop-filter:blur(10px);
+        }
+
+        .logo{
+            font-size:34px;
+            color:#00e5ff;
+            font-weight:bold;
+            animation:glow 2s infinite alternate;
+        }
+
+        @keyframes glow{
+            from{
+                text-shadow:0 0 10px #00e5ff;
+            }
+
+            to{
+                text-shadow:0 0 25px #00e5ff;
+            }
+        }
+
+        nav ul{
+            display:flex;
+            list-style:none;
+        }
+
+        nav ul li{
+            margin-left:30px;
+        }
+
+        nav ul li a{
+            text-decoration:none;
+            color:white;
+            font-size:18px;
+            transition:0.4s;
+        }
+
+        nav ul li a:hover{
+            color:#00e5ff;
+        }
+
+        /* HOME SECTION */
+
+        .hero{
+            min-height:100vh;
+            display:flex;
+            justify-content:space-around;
+            align-items:center;
+            padding:80px;
+            flex-wrap:wrap;
+        }
+
+        .hero-text{
+            width:520px;
+            animation:slideLeft 2s;
+        }
+
+        .hero-text h1{
+            font-size:65px;
+            margin-bottom:20px;
+        }
+
+        .hero-text span{
+            color:#00e5ff;
+        }
+
+        .hero-text p{
+            font-size:19px;
+            line-height:1.8;
+            margin-bottom:20px;
+        }
+
+        .btn{
+            display:inline-block;
+            padding:14px 32px;
+            background:#00e5ff;
+            color:black;
+            text-decoration:none;
+            border-radius:30px;
+            font-weight:bold;
+            transition:0.4s;
+        }
+
+        .btn:hover{
+            transform:scale(1.1);
+            background:white;
+        }
+
+        .hero-image img{
+            width:370px;
+            border-radius:25px;
+            box-shadow:0 0 30px rgba(0,229,255,0.8);
+            animation:float 4s infinite ease-in-out;
+        }
+
+        /* SECTIONS */
+
+        section{
+            padding:100px 60px;
+        }
+
+        .title{
+            text-align:center;
+            font-size:50px;
+            color:#00e5ff;
+            margin-bottom:60px;
+        }
+
+        /* HOBBIES */
+
+        .cards{
+            display:flex;
+            justify-content:center;
+            gap:30px;
+            flex-wrap:wrap;
+        }
+
+        .card{
+            width:320px;
+            background:rgba(255,255,255,0.1);
+            border-radius:20px;
+            overflow:hidden;
+            transition:0.5s;
+            backdrop-filter:blur(10px);
+        }
+
+        .card:hover{
+            transform:translateY(-10px);
+            background:rgba(255,255,255,0.2);
+        }
+
+        .card img{
+            width:100%;
+            height:220px;
+            object-fit:cover;
+        }
+
+        .card-content{
+            padding:20px;
+        }
+
+        .card-content h3{
+            color:#00e5ff;
+            margin-bottom:10px;
+        }
+
+        .card-content p{
+            line-height:1.7;
+        }
+
+        /* QUALIFICATIONS */
+
+        .qualification-container{
+            display:flex;
+            flex-direction:column;
+            align-items:center;
+            gap:30px;
+        }
+
+        .qualification-box{
+            width:75%;
+            background:rgba(255,255,255,0.1);
+            padding:30px;
+            border-radius:20px;
+            transition:0.4s;
+        }
+
+        .qualification-box:hover{
+            transform:scale(1.03);
+            background:rgba(255,255,255,0.2);
+        }
+
+        .qualification-box h3{
+            color:#00e5ff;
+            margin-bottom:10px;
+        }
+
+        /* FOOTER */
+
+        footer{
+            text-align:center;
+            padding:30px;
+            background:rgba(0,0,0,0.4);
+            margin-top:40px;
+        }
+
+        /* ANIMATIONS */
+
+        @keyframes slideLeft{
+            from{
+                transform:translateX(-100px);
+                opacity:0;
+            }
+
+            to{
+                transform:translateX(0);
+                opacity:1;
+            }
+        }
+
+        @keyframes float{
+            0%{
+                transform:translateY(0);
+            }
+
+            50%{
+                transform:translateY(-15px);
+            }
+
+            100%{
+                transform:translateY(0);
+            }
+        }
+
+        /* RESPONSIVE */
+
+        @media(max-width:900px){
+
+            nav{
+                flex-direction:column;
+            }
+
+            nav ul{
+                margin-top:20px;
+            }
+
+            .hero{
+                flex-direction:column;
+                text-align:center;
+            }
+
+            .hero-text{
+                width:100%;
+                margin-bottom:50px;
+            }
+
+            .hero-text h1{
+                font-size:45px;
+            }
+
+            .hero-image img{
+                width:300px;
+            }
+
+            .qualification-box{
+                width:100%;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <nav>
+
+        <div class="logo">Esha Javed</div>
+
+        <ul>
+            <li><a href="#home">Introduction</a></li>
+            <li><a href="#hobbies">Hobbies</a></li>
+            <li><a href="#qualification">Qualification</a></li>
+        </ul>
+
+    </nav>
+
+    <!-- HOME SECTION -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-text">
+
+            <h1>Hello, I'm <span>Esha Javed</span></h1>
+
+            <p>
+                A passionate 25-year-old from Islamabad with a creative mindset,
+                positive personality, and a deep love for learning and exploring
+                new opportunities in life.
+            </p>
+
+            <p>
+                I enjoy expressing creativity through design, discovering beautiful
+                places, reading inspiring novels, and building meaningful experiences.
+                My dream is to grow professionally while spreading positivity and confidence.
+            </p>
+
+            <a href="#hobbies" class="btn">Explore More</a>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=900&auto=format&fit=crop" alt="Girl">
+
+        </div>
+
+    </section>
+
+    <!-- HOBBIES SECTION -->
+
+    <section id="hobbies">
+
+        <h2 class="title">My Hobbies</h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?q=80&w=900&auto=format&fit=crop">
+
+                <div class="card-content">
+
+                    <h3>Novel Reading</h3>
+
+                    <p>
+                        Reading novels helps me discover different worlds,
+                        emotions, and ideas while improving creativity and imagination.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?q=80&w=900&auto=format&fit=crop">
+
+                <div class="card-content">
+
+                    <h3>Playing Games</h3>
+
+                    <p>
+                        Gaming gives me relaxation, excitement, and improves
+                        my strategic thinking and problem-solving skills.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=900&auto=format&fit=crop">
+
+                <div class="card-content">
+
+                    <h3>Outing & Traveling</h3>
+
+                    <p>
+                        I love exploring peaceful places, enjoying nature,
+                        and creating unforgettable memories with loved ones.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- QUALIFICATION SECTION -->
+
+    <section id="qualification">
+
+        <h2 class="title">My Qualifications</h2>
+
+        <div class="qualification-container">
+
+            <div class="qualification-box">
+
+                <h3>Matriculation</h3>
+
+                <p>
+                    Completed Matriculation in Bio Science with dedication
+                    and strong academic performance.
+                </p>
+
+            </div>
+
+            <div class="qualification-box">
+
+                <h3>Intermediate</h3>
+
+                <p>
+                    Completed Intermediate in Pre-Engineering while developing
+                    analytical and technical understanding.
+                </p>
+
+            </div>
+
+            <div class="qualification-box">
+
+                <h3>BBA Degree</h3>
+
+                <p>
+                    Successfully completed Bachelor of Business Administration (BBA)
+                    with passion for business, leadership, and personal growth.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 Esha Javed | Personal Portfolio Website
+        </p>
+
+    </footer>
+
+</body>
+</html>
